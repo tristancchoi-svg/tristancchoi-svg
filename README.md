@@ -6,6 +6,6 @@ Physics at Swarthmore College, Honors Astrophysics track, Class of 2029. From Po
 - **Dark skies:** a Lang Center Pilot Project on dark-sky preservation as an environmental justice issue, with fieldwork at the Hanle Dark Sky Reserve (Ladakh, India) and on Niue.
 - **Building:** co-founder and CEO of Goldfish, a social study-tracking app for iOS.
 
-**Now:** building a multispectral sky quality meter (ESP32 + AS7341) for the dark-sky project.
+**Next:** a multispectral sky quality meter (ESP32 + AS7341) for the dark-sky project.
 
 Site: [tristancchoi-svg.github.io](https://tristancchoi-svg.github.io)
